@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #4dbda5, #31d1b7, #33e757);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #fbd46d;
+  text-shadow: 0 0 10px #fbd46d;
+}
+
+#game {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 12px;
+  margin: 0 auto;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: #1e1e2f;
+  border-radius: 10px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #fefefe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.cell:hover {
+  background: #4b5d67;
+  transform: scale(1.05);
+}
+
+.cell.win {
+  background: #d00dd3 !important;
+  color: #000;
+}
+
+#status {
+  font-size: 1.5rem;
+  margin: 20px 0;
+  color: #fbd46d;
+}
+
+.restart-btn {
+  padding: 10px 25px;
+  font-size: 1.1rem;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.restart-btn:hover {
+  background: #ff4757;
+}
